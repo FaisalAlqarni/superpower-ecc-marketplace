@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    {
+      "name": "superpower-ecc",
+      "repository":
+"https://github.com/FaisalAlqarni/superpower-ecc",
+      "branch": "main",
+      "description": "Integration of Superpowers and Everything Claude Code",
+      "author": "Faisal Alqarni",
+      "version": "1.0.0"
+    }
+  ]
+}
